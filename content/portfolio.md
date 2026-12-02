@@ -24,10 +24,10 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+| Compétence 1 | utilisation de la cartographie | pour apprendre à utiliser un logiciel de cartographie | logiciel QGIS |
+| Compétence 2  | utilisation de python | avoir des bases dans la programmation | logiciel python |
+|  Compétence 3 | création de carte | apprendre à créer des cartes thématiques | logiciel inkscape |
+|  Compétence 4 (hors cursus) | faire une terrasse | apprendre un métier différent | construction, bricolage |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
