@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. L'imagerie satellite dans le cours de télédétection de deuxième année
+2. La cartographie 
+3. L'utilisation de logiciel de cartographie (QGIS 4.2)
+4. L'utilisation de logiciel de création de carte (inkscape 1.3.2)
+5. l'utilisation de programme de codage (python)
 
 ---
 
