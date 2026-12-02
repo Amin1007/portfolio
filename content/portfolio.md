@@ -14,7 +14,7 @@
 2. La cartographie 
 3. L'utilisation de logiciel de cartographie (QGIS 4.2)
 4. L'utilisation de logiciel de création de carte (inkscape 1.3.2)
-5. l'utilisation de programme de codage (python)
+5. L'utilisation de programme de codage (python)
 
 ---
 
