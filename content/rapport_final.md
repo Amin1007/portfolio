@@ -5,7 +5,7 @@
 - J’ai choisi cette question de recherche car cette année 2026 a beaucoup été marqué par des feux de forêts majoritairement en France mais aussi en Suisse donc je trouvais intéressant de montrer par un scénario fictif s’il devait y avoir des feux de forêt dans une région (en l’occurrence celle du canton de Vaud pour ce projet) pour voir quelles zones du canton seraient les plus touchées par ces feux. 
 ## Hypothèse de recherche
  - Certaines zones seront plus touchées que d'autres sur une certaine distance suivant la propagation du feux ainsi que divers bâtiments ou peut-être que non.
-## Modèle souhaité :
+## Modèle souhaité
 - Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
 - J’ai choisi un modèle de classification pour ce travail afin qu'il soit plus représentatif et démonstartif sur une carte thématique et que sa lecture soit claire et compréhensible. 
 # Marche à suivre projet
@@ -16,7 +16,7 @@
 - Couche *District*, swissTLMRegio, swisstopo, vecteur (polygones), https://data.geo.admin.ch/ch.swisstopo.swisstlmregio/swisstlmregio_2026/swisstlmregio_2026_2056.gpkg.zip, 05.11.2026, EPSG:2056 - CH1903+ / LV95, variable d’entrée
 - Couche *Bâtiments*, swissTLMRegio, swisstopo, vecteur (polygones), https://data.geo.admin.ch/ch.swisstopo.swisstlmregio/swisstlmregio_2026/swisstlmregio_2026_2056.gpkg.zip, 05.11.2026, EPSG:2056 - CH1903+ / LV95, variable d’entrée
 - Couche *Lacs*, swissTLMRegio, swisstopo, vecteur (polygones), https://data.geo.admin.ch/ch.swisstopo.swisstlmregio/swisstlmregio_2026/swisstlmregio_2026_2056.gpkg.zip, 05.11.2026, EPSG:2056 - CH1903+ / LV95, habillage de la carte
-## Etapes dans QGIS:
+## Etapes dans QGIS
 1. On veut garder que le canton de Vaud de la couche des cantons. Pour ce faire on applique une *sélection par expression* dans l'onglet du même nom et on rentre : *"name" ILIKE 'Vaud'*.
 2. Via l'expression précédente, le canton de Vaud est en surbrillance et avec on utlise l'outil *regrouper* comme couche d'entrée *canton*, on côche les entités sélectionnées et cela nous sort une couche uniquement avec le canton de Vaud.
 3. Pour cette étape on va utiliser l'outil *couper* avec les couches : forêt, bâtiments, districts, communes et la couche des lacs pour l'habillage de la carte afin que toutes ces couches soient dimensionnées à celle du canton de Vaud. Exemple : comme couche source on met forêt et la couche de superposition celle du canton de vaud. Puis on répète cela pour chaque couche que l'on veut dimensionnée à la taille du canton de vaud.
