@@ -581,7 +581,7 @@ Les zones les plus touchées sont celles qui apparaissent dans les classes les p
 ### Limites
 
 - **Scénario fictif** : la zone tampon est une distance constante de 250 m autour de toutes les forêts. Elle ne modélise ni la propagation réelle (vent, pente, végétation, météo), ni l'intervention des secours, ni la probabilité qu'un feu se déclare.
-- **Choix de la distance** : le résultat dépend fortement de ce paramètre (voir le test de sensibilité en section 7).
+- **Choix de la distance** : le résultat dépend fortement de ce paramètre (voir le test de sensibilité en section 7). Si une distance plus petites avait été prises comme par exemple 100 mètres peu de bâtiments auraient été pris en compte et si celle-ci avait été trop grande comme 500 mètres alors tout le canton serait sous les flammes et l'intérêt d'une carte thématique ne servirait plus à rien.
 - **Bâtiments** : swissTLMRegio est un produit généralisé (usage ~1:200 000) ; le nombre de bâtiments peut différer de celui des données cadastrales ou de swissTLM3D.
 - **Centroïdes** : un bâtiment est assigné à un seul district ou une seule commune d'après son centroïde, ce qui peut déplacer légèrement le comptage pour les bâtiments proches d'une limite.
 - **Nombre brut** : la carte montre un nombre absolu, influencé par la densité du bâti et la taille des districts ou communes ; la section 6 donne la part et l'écart à une répartition proportionnelle pour nuancer la lecture.
