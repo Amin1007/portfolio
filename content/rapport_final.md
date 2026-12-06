@@ -1,9 +1,11 @@
 # Rapport final
-
-## Question de recherche
+## Contexte et objectifs
+L'été 2026 a connu de fortes vagues de chaleur et des périodes de sécheresse dans l'environnement, cela s'est vu surtout en France voisine où les surfaces de forêt ont subi beaucoup de perte de surface à cause des incendies qui se sont produits. J'ai choisi le canton de Vaud car c'est un canton où sa surface présente beaucoup de forêts.
+Le but de ce travail de recherche est de démontrer via des cartes thématiques quels seraient les impacts si des feux de forêts se produisaient sur une distance hypothétique en Suisse et plus particulièrement dans le canton de Vaud. L'objectif recherché est de montrer combien de bâtiments seraient touchés et quelles communes subiraient le plus de dégâts.
+### Question de recherche
 - Quels seraient les zones (communes comme bâtiments) les plus touchées lors de feu de forêt dans le canton de Vaud. 
 - J’ai choisi cette question de recherche car cette année 2026 a beaucoup été marqué par des feux de forêts majoritairement en France mais aussi en Suisse donc je trouvais intéressant de montrer par un scénario fictif s’il devait y avoir des feux de forêt dans une région (en l’occurrence celle du canton de Vaud pour ce projet) pour voir quelles zones du canton seraient les plus touchées par ces feux. 
-## Hypothèse de recherche
+### Hypothèse de recherche
  - Certaines zones seront plus touchées que d'autres sur une certaine distance suivant la propagation du feux ainsi que divers bâtiments ou peut-être que non.
 ## Modèle souhaité
 - Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
