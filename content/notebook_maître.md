@@ -148,7 +148,7 @@ def trouver_fichier(nom):
             f"Fichier introuvable : {nom}. Placez-le dans '{DOSSIER_DONNEES}' ou mettez TELECHARGER = True."
         )
     return trouves[0]
-```
+
 ## 2. Données sources
 
 On charge les couches sources. Pour ne pas lire toute la Suisse, les couches sont lues uniquement dans le rectangle englobant du canton de Vaud (`bbox`). Elles sont ensuite :
@@ -156,7 +156,7 @@ On charge les couches sources. Pour ne pas lire toute la Suisse, les couches son
 - converties en 2D (certaines couches swisstopo contiennent une altitude Z) ;
 - reprojetées en EPSG:2056 si nécessaire (la forêt peut être en EPSG:21781) ;
 - réparées si une géométrie est invalide.
-
+```
 def _polygones_seulement(geoms):
     """Ne garde que les parties polygonales (une réparation ou une intersection peut créer d'autres types)."""
     geoms = np.asarray(geoms, dtype=object).copy()
@@ -204,7 +204,8 @@ canton_brut = nettoyer(cantons[cantons["name"].str.casefold() == NOM_CANTON.case
 assert len(canton_brut) > 0, f"Canton '{NOM_CANTON}' introuvable dans la couche des cantons"
 BBOX_VAUD = tuple(canton_brut.total_bounds)
 print("Emprise du canton de Vaud (EPSG:2056) :", [round(v) for v in BBOX_VAUD])
-
+```
+```
 def lire_foret(bbox):
     """Forêt : couche 'Foret' de tp3.gpkg ; à défaut, repli sur swissTLM3D (à vérifier)."""
     try:
@@ -229,11 +230,11 @@ src = {
     "foret": nettoyer(lire_foret(BBOX_VAUD)),
 }
 print({nom: len(g) for nom, g in src.items()})
-
+```
 ## 3. Analyse exploratoire
 
 On regarde les couches sources dans l'emprise du canton, **avant** le découpage : certaines débordent sur les cantons voisins, ce qui justifie l'étape de découpage de la section 4. Les corrélations ne peuvent être examinées qu'une fois le tableau d'analyse construit : elles sont traitées en section 6.
-
+```
 resume = pd.DataFrame({
     nom: {
         "entités": len(g),
@@ -243,7 +244,8 @@ resume = pd.DataFrame({
     for nom, g in src.items()
 }).T
 resume
-
+```
+```
 fig, ax = plt.subplots(figsize=(11, 8))
 src["districts"].plot(ax=ax, color="#eef3cd", edgecolor="#999999", linewidth=0.4)
 src["foret"].plot(ax=ax, color="#5fbf5f", linewidth=0, rasterized=True)
@@ -262,7 +264,8 @@ ax.legend(
 ax.set_title("Couches sources dans l'emprise du canton de Vaud (avant découpage)")
 ax.set_axis_off()
 plt.show()
-
+```
+```
 fig, axes = plt.subplots(1, 2, figsize=(12, 4))
 for ax, (cle, titre) in zip(axes, [("batiments", "Surface des bâtiments"), ("foret", "Surface des polygones de forêt")]):
     surfaces = src[cle].area
@@ -273,7 +276,7 @@ for ax, (cle, titre) in zip(axes, [("batiments", "Surface des bâtiments"), ("fo
     ax.set_title(titre)
 plt.tight_layout()
 plt.show()
-
+```
 ## 4. Chaîne de prétraitements
 
 La chaîne du Modeleur graphique de QGIS (`Modèle_projet_perso.model3`) est reproduite ici en Python, étape par étape :
@@ -289,7 +292,7 @@ La chaîne du Modeleur graphique de QGIS (`Modèle_projet_perso.model3`) est rep
 | Compter les points dans les polygones (districts, puis communes) | `native:countpointsinpolygon` ×2 | fonction `compter_points()` |
 
 Les bâtiments sont transformés en centroïdes pour qu'un bâtiment à cheval sur deux districts (ou deux communes) ne soit pas compté deux fois.
-
+```
 def decouper(gdf, masque):
     """Équivalent de `native:clip` : tronque les entités de `gdf` à la limite du polygone `masque`."""
     shapely.prepare(masque)
@@ -314,7 +317,8 @@ def compter_points(polygones, points):
     polygones = polygones.reset_index(drop=True)
     paires = polygones.sindex.query(points.geometry.values, predicate="within")  # [indices points, indices polygones]
     return np.bincount(paires[1], minlength=len(polygones))
-
+```
+```
 def espace(n):
     """Sépare les milliers par une espace : 12345 -> '12 345'."""
     return f"{int(n):,}".replace(",", " ")
@@ -350,7 +354,7 @@ communes_res["nb_bat_touches"] = compter_points(communes_res, centroides)
 print(f"Bâtiments dans le canton : {espace(len(batiments_vd))}")
 print(f"Bâtiments touchés        : {espace(len(batiments_touches))}")
 print(f"Part touchée             : {len(batiments_touches) / len(batiments_vd):.1%}")
-
+```
 ## 5. Modélisation : classification en degrés de couleur
 
 Ce projet ne repose pas sur un modèle prédictif mais sur un **modèle de classification** : le nombre de bâtiments touchés est réparti en classes de même effectif (**quantiles**) afin que la carte thématique soit claire et lisible.
@@ -359,7 +363,7 @@ Ce projet ne repose pas sur un modèle prédictif mais sur un **modèle de class
 - communes : 4 classes.
 
 Une valeur égale à une borne est rangée dans la classe inférieure, comme dans QGIS. Les bornes obtenues sont comparées à celles du projet QGIS ; l'option `UTILISER_BORNES_QGIS = True` permet de reprendre exactement les bornes du projet QGIS.
-
+```
 UTILISER_BORNES_QGIS = False
 BORNES_QGIS = {                       # lues dans le projet QGIS (couches du groupe « results »)
     "districts": [0, 2.4, 369.4, 984],
@@ -401,14 +405,14 @@ tableau_classes = pd.DataFrame({
 })
 print("Bornes dans le projet QGIS :", BORNES_QGIS)
 tableau_classes
-
+```
 ## 6. Résidus et contrôles
 
 Il n'y a pas de modèle ajusté, donc pas de résidus au sens strict. Cette section remplit le même rôle de vérification :
 
 1. **contrôles de cohérence** du comptage ;
 2. **écart à une répartition proportionnelle** : un district très construit contient mécaniquement plus de bâtiments touchés. On compare donc le nombre observé de bâtiments touchés au nombre attendu si chaque bâtiment du canton avait la même probabilité d'être touché (taux global). Un écart positif signifie qu'il y a plus de bâtiments touchés qu'attendu.
-
+```
 # 1. Contrôles de cohérence
 hors_districts = len(centroides) - districts_res["nb_bat_touches"].sum()
 hors_communes = len(centroides) - communes_res["nb_bat_touches"].sum()
@@ -416,7 +420,8 @@ print(f"Centroïdes en dehors de tout district : {hors_districts}")
 print(f"Centroïdes en dehors de toute commune : {hors_communes}")
 print("(une valeur négative signifie qu'un centroïde tombe dans deux polygones qui se chevauchent)")
 assert districts_res["nb_bat_touches"].max() <= len(centroides)
-
+```
+```
 # 2. Écart à une répartition proportionnelle
 centroides_tous = batiments_vd.set_geometry(batiments_vd.geometry.centroid)
 districts_res["nb_bat_total"] = compter_points(districts_res, centroides_tous)
@@ -430,7 +435,8 @@ for tab in (districts_res, communes_res):
 
 colonnes = ["name", "nb_bat_total", "nb_bat_touches", "part_touchee_pct", "nb_attendu", "residu"]
 districts_res[colonnes].sort_values("residu", ascending=False).round(1).reset_index(drop=True)
-
+```
+```
 fig, axes = plt.subplots(1, 2, figsize=(12, 5))
 for ax, tab, titre in zip(axes, (districts_res, communes_res), ("Districts", "Communes")):
     ax.scatter(tab["nb_bat_total"], tab["nb_bat_touches"], s=20, color="#b90202", alpha=0.7)
@@ -443,7 +449,7 @@ for ax, tab, titre in zip(axes, (districts_res, communes_res), ("Districts", "Co
     ax.legend()
 plt.tight_layout()
 plt.show()
-
+```
 ## 7. Cartes du scénario et incertitudes
 
 Les deux cartes thématiques correspondent aux couches du groupe `results` du projet QGIS :
@@ -452,7 +458,7 @@ Les deux cartes thématiques correspondent aux couches du groupe `results` du pr
 - **carte des communes** : même principe (sans noms, pour ne pas surcharger la carte).
 
 Les lacs servent d'habillage.
-
+```
 def barre_echelle(ax, emprise, longueur_m=10_000):
     """Barre d'échelle placée dans le coin inférieur gauche de l'emprise du canton."""
     xmin, ymin, xmax, ymax = emprise
@@ -505,18 +511,19 @@ fig_districts = carte_gradue(
     "carte_districts_batiments_touches.png", "districts", etiquettes="name",
 )
 plt.show()
-
+```
+```
 fig_communes = carte_gradue(
     communes_res, "nb_bat_touches", bornes_communes, COULEURS_COMMUNES,
     "Bâtiments touchés par un feu de forêt fictif, par commune (canton de Vaud)",
     "carte_communes_batiments_touches.png", "communes",
 )
 plt.show()
-
+```
 ### Sensibilité à la distance de propagation
 
 La distance de 250 m est un choix. On regarde comment la part de bâtiments touchés évolue avec d'autres distances, ce qui justifie (ou non) le choix de 250 m.
-
+```
 distances = [100, 250, 500, 1000]
 lignes = []
 for d in distances:
@@ -525,11 +532,11 @@ for d in distances:
     n = np.unique(p[0]).size
     lignes.append({"Distance (m)": d, "Bâtiments touchés": n, "Part des bâtiments du canton (%)": round(100 * n / len(batiments_vd), 1)})
 pd.DataFrame(lignes)
-
+```
 ## 8. Export
 
 Les couches sont écrites dans `projet.gpkg` : préfixe `input_` pour les couches prétraitées, préfixe `results_` pour les résultats. Les noms de champs sont sans accents pour faciliter la réutilisation.
-
+```
 couches_input = {
     "input_canton_vaud": canton_vd[["geometry"]],
     "input_foret_vaud": foret_vd[["geometry"]],
@@ -552,9 +559,9 @@ for nom, gdf in {**couches_input, **couches_results}.items():
     gdf.to_file(GPKG_SORTIE, layer=nom, driver="GPKG")
 
 print(pyogrio.list_layers(GPKG_SORTIE))
-
+```
 ## 9. Conclusion
-
+```
 top_d = districts_res.sort_values("nb_bat_touches", ascending=False).head(3)
 top_c = communes_res.sort_values("nb_bat_touches", ascending=False).head(3)
 
@@ -566,7 +573,7 @@ for _, r in top_d.iterrows():
 print("\nCommunes comptant le plus de bâtiments touchés :")
 for _, r in top_c.iterrows():
     print(f"  - {r['name']} : {int(r['nb_bat_touches'])} bâtiments ({r['part_touchee_pct']:.1f} % de ses bâtiments)")
-
+```
 ### Réponse à la question de recherche
 
 Les zones les plus touchées sont celles qui apparaissent dans les classes les plus foncées des deux cartes (section 7), et dont les noms sont listés ci-dessus. Le tableau de la section 6 permet de distinguer deux cas : les districts et communes où le nombre de bâtiments touchés est élevé simplement parce qu'ils comptent beaucoup de bâtiments, et ceux où la part de bâtiments touchés est supérieure à la moyenne du canton (résidu positif). L'hypothèse de départ (des zones touchées sur une certaine distance, avec divers bâtiments) est confirmée si la zone tampon atteint effectivement des bâtiments, ce que le décompte ci-dessus permet de vérifier.
