@@ -62,7 +62,7 @@ Les cartes sont aussi exportées en PNG dans `figures/`.
 3. Exécuter *Restart & Run All*. Aucune étape n'est aléatoire ; la graine est tout de même fixée.
 
 ## 1. Configuration
-from pathlib import Path
+```from pathlib import Path
 import zipfile
 
 import numpy as np
@@ -115,7 +115,7 @@ SOURCES = {
 COULEURS_DISTRICTS = ["#f7eaea", "#f05b5b", "#b90202"]              # 3 classes
 COULEURS_COMMUNES = ["#ffbfbf", "#ff8080", "#f50d0d", "#650e0e"]    # 4 classes
 COULEUR_LACS = "#4079da"
-COULEUR_CONTOUR = "#232323"
+```COULEUR_CONTOUR = "#232323"
 
 def telecharger_et_extraire(url, dossier):
     """Télécharge un fichier .zip (s'il n'est pas déjà présent) et l'extrait dans `dossier`."""
