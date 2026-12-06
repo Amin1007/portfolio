@@ -8,7 +8,7 @@ Le but de ce travail de recherche est de démontrer via des cartes thématiques 
  - Certaines communes seront plus touchées que d'autres sur une distance de propagation des des feux de 250 mètres. Le nombre de bâtiments touchés variera aussi suivants les zones.
 
 ## Méthodologie
-- Voici les données d'origine avec leur source et lien respectifs :
+Géodonnées : Voici les données d'origine avec leur source et lien respectifs :
 - Couche *Canton*, swissBOUNDARIES3D, swisstopo, vecteur (polygones), https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/swissboundaries3d_2026-01_2056_5728.gpkg.zip, 05.11.2026, EPSG:2056 - CH1903+ / LV95, variable d’entrée
 - Cocuhe *Communes*, swissTLMRegio, swisstopo, vecteur (polygones), https://data.geo.admin.ch/ch.swisstopo.swisstlmregio/swisstlmregio_2026/swisstlmregio_2026_2056.gpkg.zip, 05.11.2026, EPSG:2056 - CH1903+ / LV95, variable d’entrée
 - Couche *Surface de forêt*, swissTLM3D, swisstopo, vecteur (polygones), https://data.geo.admin.ch/ch.swisstopo.swisstlm3d/swisstlm3d_2026-02/swisstlm3d_2026-02_2056_5728.gpkg.zip, 05.11.2026, EPSG:21781 - CH1903 / LV03, variable d’entrée
