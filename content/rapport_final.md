@@ -20,10 +20,10 @@ Voici les données d'origine avec leur source et lien respectifs :
 En ce qui concerne ces jeux de données celui qui m'as posé le plus de problème est celui de *swissTLM3D* car ils contient énormément de données allant par exemple des données hydrauliques en tout genre aux des surfaces de forêts. De plus celui si ne se limite pas aux frontières suisses, il prend aussi des données des pays limitrophes ce qui leur rend complexe. Pour les autres jeux de données ceux-ci se limitent aux frontières suisses ce qui les rendent faciles à exploiter.
 
 ### Chaîne de pré-traitement (S'il faut plus d'informations consulté le README)
-Pour commencer on utilise les données brutes des cantons en y appliquant une sélection par expression pour avoir uniquement le canton de Vaud puis on le regroupe pour que ça en fasse une couche.
-Ensuite on prend les données brutes des bâtiments, communes, districts, forêts et lacs pour les couper aux dimensions du canton de Vaud et avoir uniquement les données qui concernent ce canton.
+- Pour commencer on utilise les données brutes des cantons en y appliquant une sélection par expression pour avoir uniquement le canton de Vaud puis on le regroupe pour que ça en fasse une couche.
+- Ensuite on prend les données brutes des bâtiments, communes, districts, forêts et lacs pour les couper aux dimensions du canton de Vaud et avoir uniquement les données qui concernent ce canton.
 Une fois toutes les données coupées on peut commencer à travailler sur la question de recherche en appliquant une zone tampon de 250 mètres sur les forêts du canton de Vaud et en appliquant une extraction par localisation afin de voir et quantifier les bâtiments qui sont touchés par cette zone tampon.
-Pour terminer on effectue les manipulations pour la mise en place de la création des futures cartes en appliquant un comptage des points (bâtiments) dans les polygones (communes et districts) afin de voir combien de bâtiments sont touchées dans les districts et quelles communes sont les plus touchées.
+- Pour terminer on effectue les manipulations pour la mise en place de la création des futures cartes en appliquant un comptage des points (bâtiments) dans les polygones (communes et districts) afin de voir combien de bâtiments sont touchées dans les districts et quelles communes sont les plus touchées.
 
 ## Modèle souhaité
 - Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
