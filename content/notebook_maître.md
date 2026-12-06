@@ -6,7 +6,7 @@
 ## Modèle souhaité
 - Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
 - J’ai choisi un modèle de classification pour ce travail afin qu'il soit plus représentatif et démonstartif sur une carte thématique et que sa lecture soit claire et compréhensible. 
-# Feux de forêt dans le canton de Vaud : quels districts et quelles communes seraient les plus touchés ?
+# Feux de forêt dans le canton de Vaud : Combien de bâtiment et quelles communes seraient les plus touchés ?
 
 *Scénario fictif : zone tampon de 250 m autour des surfaces de forêt*
 
