@@ -12,7 +12,6 @@ project:
     - file: content/portfolio.md
     - file: content/rapport_final.md
     - file: content/notebook_projet_perso.ipynb
-    - file: content/notebook_maître.md
     
 site:
   template: book-theme
