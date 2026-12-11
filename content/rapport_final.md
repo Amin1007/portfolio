@@ -5,7 +5,7 @@ Le but de ce travail de recherche est de démontrer via des cartes thématiques 
 ### Question de recherche
 - Quels seraient les zones (communes comme bâtiments) les plus touchées lors de feu de forêt dans le canton de Vaud. 
 ### Hypothèse de recherche
- - Certaines communes seront plus touchées que d'autres sur une distance de propagation des des feux de 250 mètres. Le nombre de bâtiments touchés variera aussi suivants les zones.
+ - Certaines communes seront plus touchées que d'autres sur une distance de propagation des feux de 250 mètres. Le nombre de bâtiments touchés variera aussi suivants les zones.
 
 ## Méthodologie
 ### Géodonnées
