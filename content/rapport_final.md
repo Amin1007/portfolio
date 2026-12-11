@@ -29,7 +29,7 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 ![Modèle QGIS](img/Modèle_QGIS.png)
 
 ## Résultats
-![Carte bâtiments tocuhés](img/Carte_bat_touchés.pdf)
+![Carte bâtiments touchés](img/Carte_bat_touchés.pdf)
 ![Carte communes touchées](img/Carte_communes_touchées.pdf)
 ## Modèle souhaité
 - Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
