@@ -29,7 +29,8 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 ![Modèle QGIS](img/Modèle_QGIS.png)
 
 ## Résultats
-
+![Modèle QGIS](img/Modèle_QGIS.png)
+![Modèle QGIS](img/Modèle_QGIS.png)
 ## Modèle souhaité
 - Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
 - J’ai choisi un modèle de classification pour ce travail afin qu'il soit plus représentatif et démonstartif sur une carte thématique et que sa lecture soit claire et compréhensible.
