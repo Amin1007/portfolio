@@ -26,7 +26,7 @@
 |---|---|---|---|
 | GEOINFORMATIQUE 2 | Utilisation de la cartographie lors des cours de géosciences de première année sur QGIS | Pour apprendre à utiliser un logiciel de cartographie | Logiciel QGIS via les devoirs donnés par le professeur Kaiser à l'UNIL |
 | GEOINFORMATIQUE 1  | Utilisation de python lors des cours de géoscience de première année | Vouloir avoir des bases dans la programmation | Logiciel python avec les devoirs donnés par le professeur Kaiser à l'UNIL |
-| GEOINFORMATIQUE 1 | Création de carte lors des cours de première année sur QGIS | Continuer à apprendre à créer des cartes thématiques | Logiciel inkscape |
+| GEOINFORMATIQUE 1 | Création de carte lors des cours de première année sur QGIS | Continuer à apprendre à créer des cartes thématiques | Logiciel inkscape avoir les devoirs donnés par le professeur Kaiser à l'UNIL |
 | Entreprise DA technique (hors cursus) | Faire une terrasse d'un client avec mon patron | Vouloir apprendre un métier différent | Facture auprès du client |
 ---
 
