@@ -6,6 +6,9 @@ Le but de ce travail de recherche est de démontrer via des cartes thématiques 
 - Quels seraient les zones (communes comme bâtiments) les plus touchées lors de feu de forêt dans le canton de Vaud. 
 ### Hypothèse de recherche
  - Certaines communes seront plus touchées que d'autres sur une distance de propagation des feux de 250 mètres. Le nombre de bâtiments touchés variera aussi suivants les zones.
+### Modèle souhaité
+- Pour la chaîne de prétraitement, celle-ci est faite avec le Modeleur graphique du logiciel QGIS 4.2
+- J’ai choisi un modèle de classification pour ce travail afin qu'il soit plus représentatif et démonstartif sur une carte thématique et que sa lecture soit claire et compréhensible.
 
 ## Méthodologie
 ### Géodonnées
