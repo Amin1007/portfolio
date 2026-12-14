@@ -29,8 +29,8 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 ![Modèle QGIS](img/Modèle_QGIS.png)
 
 ## Résultats
-- Régression spatialisée
-- Incertitudes
+### Régression spatialisée
+### Incertitudes
 ![Carte bâtiments touchés](img/Carte_bat_touchés.pdf)
 ![Carte communes touchées](img/Carte_communes_touchées.pdf)
 - On peut constater que les résultats obtenus manuellement via le logiciel QGIS est ceux obtenu par modélisation sont plutôt similaire. les différences sont au niveau des couleurs qui ne sont pas exactement les mêmes et aussi au niveau des légendes qui sont plus complètes dans le résultat de la modélisation.
