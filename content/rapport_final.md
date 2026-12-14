@@ -65,7 +65,7 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 ```{embed} #incertitudes-tableau
 ```
 
-(Ton interprétation et tes limites, en 1–2 phrases.)
+(Les cartes ne dépendent pas seulement des données : la même série de comptages donne des classes différentes selon l'outil, la méthode des quantiles et les entités incluses (ici, les morceaux de districts et communes voisins à zéro). Les comptages eux-mêmes restent approximatifs, car swissTLMRegio regroupe souvent plusieurs bâtiments en un seul polygone et la zone tampon fixe de 250 m ne représente pas la propagation réelle d'un feu.)
 
 ![Carte bâtiments touchés](img/Carte_bat_touchés.pdf)
 ![Carte communes touchées](img/Carte_communes_touchées.pdf)
