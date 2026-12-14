@@ -69,6 +69,7 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 
 ![Carte bâtiments touchés](img/Carte_bat_touchés.pdf)
 ![Carte communes touchées](img/Carte_communes_touchées.pdf)
+
 - On peut constater que les résultats obtenus manuellement via le logiciel QGIS est ceux obtenu par modélisation sont plutôt similaire. les différences sont au niveau des couleurs qui ne sont pas exactement les mêmes et aussi au niveau des légendes qui sont plus complètes dans le résultat de la modélisation.
 - De manière générale, les résultats obtenus via la méthode QGIS ou la modélisation réponde à la question de recherche et permet de visualiser combien de bâtiments seraient touché et quelles communes seraient les plus impactées par ces feux de forêts qui se propageraient sur 250 mètres
 ## Modèle souhaité
