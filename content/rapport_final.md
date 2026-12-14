@@ -29,7 +29,7 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 - Pour terminer on effectue les manipulations pour la mise en place de la création des futures cartes en appliquant un comptage des points (bâtiments) dans les polygones (communes et districts) afin de voir combien de bâtiments sont touchées dans les districts et quelles communes sont les plus touchées.
 - Schéma de la chaîne de pré-traitement
 
-![Modèle QGIS](img/Modèle_QGIS.png)
+![Modèle QGIS](img/chaine_pretraitement.png)
 
 ## Résultats
 
