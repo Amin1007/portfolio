@@ -29,8 +29,43 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 ![Modèle QGIS](img/Modèle_QGIS.png)
 
 ## Résultats
+
+### Cartes du scénario
+
+```{embed} #carte-districts
+```
+
+```{embed} #carte-communes
+```
+
+```{embed} #sensibilite-distance
+```
+
 ### Régression spatialisée
+
+(Texte d'explication : objectif, variables, modèle, choix des intervalles de prédiction…)
+
+```{embed} #reg-modele
+```
+
+```{embed} #reg-evaluation
+```
+
+```{embed} #reg-ic-bootstrap
+```
+
+```{embed} #reg-ip-graphique
+```
+
+```{embed} #reg-cartes
+```
+
 ### Incertitudes
+
+```{embed} #incertitudes-tableau
+```
+
+(Ton interprétation et tes limites, en 1–2 phrases.)
 
 ![Carte bâtiments touchés](img/Carte_bat_touchés.pdf)
 ![Carte communes touchées](img/Carte_communes_touchées.pdf)
