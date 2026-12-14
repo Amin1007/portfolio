@@ -75,3 +75,6 @@ Ce qu'on peut dire sur les carte est qu'elles ne dépendent pas seulement des do
 
 - On peut constater que les résultats obtenus manuellement via le logiciel QGIS est ceux obtenu par modélisation sont plutôt similaire. les différences sont au niveau des couleurs qui ne sont pas exactement les mêmes et aussi au niveau des légendes qui sont plus complètes dans le résultat de la modélisation.
 - De manière générale, les résultats obtenus via la méthode QGIS ou la modélisation réponde à la question de recherche et permet de visualiser combien de bâtiments seraient touché et quelles communes seraient les plus impactées par ces feux de forêts qui se propageraient sur 250 mètres.
+
+## Lien du dossier du projet
+https://1drv.ms/u/c/ecd7df0a2f206bd6/IQCCpcPq6cMARoddkoWd5-a9AWBu2r9WmiqV_7TVDiAhDZU?e=bBti50
