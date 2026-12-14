@@ -67,8 +67,8 @@ Une fois toutes les données coupées on peut commencer à travailler sur la que
 
 (Les cartes ne dépendent pas seulement des données : la même série de comptages donne des classes différentes selon l'outil, la méthode des quantiles et les entités incluses (ici, les morceaux de districts et communes voisins à zéro). Les comptages eux-mêmes restent approximatifs, car swissTLMRegio regroupe souvent plusieurs bâtiments en un seul polygone et la zone tampon fixe de 250 m ne représente pas la propagation réelle d'un feu.)
 
-![Carte bâtiments touchés](img/Carte_bat_touchés.pdf)
-![Carte communes touchées](img/Carte_communes_touchées.pdf)
+![Carte bâtiments touchés](img/Carte_bat_touchés.png)
+![Carte communes touchées](img/Carte_communes_touchées.png)
 
 - On peut constater que les résultats obtenus manuellement via le logiciel QGIS est ceux obtenu par modélisation sont plutôt similaire. les différences sont au niveau des couleurs qui ne sont pas exactement les mêmes et aussi au niveau des légendes qui sont plus complètes dans le résultat de la modélisation.
 - De manière générale, les résultats obtenus via la méthode QGIS ou la modélisation réponde à la question de recherche et permet de visualiser combien de bâtiments seraient touché et quelles communes seraient les plus impactées par ces feux de forêts qui se propageraient sur 250 mètres
